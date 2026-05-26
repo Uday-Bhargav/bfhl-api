@@ -40,12 +40,12 @@ docker build -t bfhl-api .
 docker run -p 8080:8080 bfhl-api
 ```
 
-## Deploy to Railway
+## Deploy to Render
 
 1. Push this repo to GitHub
-2. Go to [railway.app](https://railway.app) → New Project → Deploy from GitHub
-3. Railway auto-detects the Dockerfile and deploys
-4. The `PORT` env variable is set automatically by Railway
+2. Go to [render.com](https://render.com) → New + → Web Service → Deploy from GitHub
+3. Select **Docker** as runtime, **Free** instance type
+4. Render auto-detects the Dockerfile and deploys
 
 ## Example Request
 
@@ -58,4 +58,4 @@ curl -X POST https://YOUR_URL/bfhl \
 ## Author
 - **Uday Bhargav**
 - Email: udaybhargav230978@acropolis.in
-- Roll: 0827CD231073
+- Roll no.: 0827CD231073
