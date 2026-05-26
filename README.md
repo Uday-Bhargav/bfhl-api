@@ -50,7 +50,7 @@ docker run -p 8080:8080 bfhl-api
 ## Example Request
 
 ```bash
-curl -X POST https://YOUR_URL/bfhl \
+curl -X POST https://bfhl-api-a1h7.onrender.com/bfhl \
   -H "Content-Type: application/json" \
   -d '{"data": ["a", "1", "334", "4", "R", "$"]}'
 ```
